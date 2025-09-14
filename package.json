@@ -1,0 +1,21 @@
+{
+  "name": "heroes-api-server",
+  "version": "1.0.0",
+  "description": "API server for heroes data using json-server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'No build step required'"
+  },
+  "keywords": ["api", "json-server", "heroes", "express"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "json-server": "^0.17.4",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
